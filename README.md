@@ -30,7 +30,7 @@ The short version:
 This repo now includes a first one-node Docker runtime:
 
 - `GET /health` and `GET /api/v1/health`;
-- `POST /api/v1/deploy` compatible with the archive and headers sent by `w7s-io/w7s-cloud@v1`;
+- `POST /api/v1/deploy` compatible with the archive and headers sent by `w7s-io/w7s-deploy@v1`;
 - static frontend serving from `dist/client`, `frontend/dist`, `dist`, `build`, `out`, or `public`;
 - JavaScript backend serving from `backend/index.js`, `worker/index.js`, `dist/server/index.js`, or `server/index.js`;
 - `w7s.json` parsing for `vars`, `secrets`, `bindings.kv`, and `bindings.d1`;

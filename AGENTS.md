@@ -12,7 +12,7 @@ The core user story is:
 2. Any node can serve frontend assets or backend services.
 3. Nodes can join a simple mesh so traffic and deployments are not tied to one machine.
 4. `cloudflared` is only a domain/tunnel bridge when the operator wants Cloudflare DNS/proxying.
-5. The runtime keeps the W7S deploy contract compatible where practical with `w7s-io/w7s-cloud@v1`.
+5. The runtime keeps the W7S deploy contract compatible where practical with `w7s-io/w7s-deploy@v1`.
 
 Do not turn this into a Kubernetes-first platform. Prefer Docker/Compose, explicit volumes, health checks, and clear operational commands before adding orchestration layers.
 

@@ -21,7 +21,7 @@
 - Package the service as a Docker image.
 - Support a mesh where any node can serve frontend or backend traffic.
 - Use `cloudflared` only as an optional domain/tunnel bridge.
-- Keep the W7S deploy contract compatible where practical with `w7s-io/w7s-cloud@v1`.
+- Keep the W7S deploy contract compatible where practical with `w7s-io/w7s-deploy@v1`.
 
 ## Current Architecture Plan
 
@@ -39,7 +39,7 @@
 - Compose service: `w7s` in `docker-compose.yml`.
 - Optional token-based Cloudflare Tunnel profile: `cloudflared` in `docker-compose.yml`.
 - Included deployable sample: `examples/hello-world`, with static frontend in `dist/` and backend handler in `backend/index.js`.
-- Supported deploy API: `POST /api/v1/deploy` with the archive/headers sent by `w7s-io/w7s-cloud@v1`.
+- Supported deploy API: `POST /api/v1/deploy` with the archive/headers sent by `w7s-io/w7s-deploy@v1`.
 - Supported health APIs: `GET /health` and `GET /api/v1/health`.
 - Supported local direct app route: `/_w7s/:owner/:repo/*`.
 - Supported runtime config: `w7s.json` `vars` and `secrets`, with values decoded from `x-w7s-vars` and `x-w7s-secrets`.

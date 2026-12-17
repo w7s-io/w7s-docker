@@ -7,7 +7,7 @@ Build a Docker-packaged W7S runtime that can replace the Cloudflare execution pa
 The target operator experience is:
 
 ```text
-GitHub Actions using w7s-io/w7s-cloud@v1
+GitHub Actions using w7s-io/w7s-deploy@v1
   -> operator-owned /api/v1/deploy endpoint
   -> one or more W7S Docker nodes
   -> any healthy node can serve static assets or backend requests
@@ -26,7 +26,7 @@ GitHub Actions using w7s-io/w7s-cloud@v1
 ## Design Principles
 
 1. Preserve the deploy contract.
-   Existing app repos should keep using `w7s-io/w7s-cloud@v1` and only change `deploy-url` when targeting a self-hosted mesh.
+   Existing app repos should keep using `w7s-io/w7s-deploy@v1` and only change `deploy-url` when targeting a self-hosted mesh.
 
 2. Keep a one-node install useful.
    A single Compose stack must be production-capable before multi-node features are required.
@@ -292,7 +292,7 @@ Deliver:
 
 Acceptance:
 
-- deploy a static repo with `w7s-io/w7s-cloud@v1`;
+- deploy a static repo with `w7s-io/w7s-deploy@v1`;
 - serve production and branch URL locally;
 - `/health` includes non-unknown `branch`, `commitHash`, and `deployedAt`.
 
